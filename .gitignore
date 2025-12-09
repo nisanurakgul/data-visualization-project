@@ -10,6 +10,7 @@ temp/
 *.svg
 *.mp3
 *.wav
+*.mp4
 .Rhistory
 .RData
 __pycache__/
